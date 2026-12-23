@@ -37,6 +37,10 @@ Open `preview.mp4` in a player that supports MP4 timed text. At one second, turn
 
 The hand shows what to turn. The word **딸깍** tells you when to stop. If the camera cuts back to the presenter, keep “lens” in the sentence. Try **딸깍할 때까지 렌즈를 돌리세요**.
 
+## Drawing the captions yourself?
+
+In this [two-cue timing check](examples/pause/), the camera operator waits 800 ms. See why adding a page break in a Remotion project can still leave text on screen through the pause. This optional Node.js example is available in the repository. The MP4 skill runs independently.
+
 ## Limits and tests
 
 The tool expects one video stream and optional audio. Start with a clean MP4. Other existing tracks, overlapping captions, nonpositive durations, cues beyond the picture and styled subtitles are rejected. Use a plain UTF-8 SRT containing Hangul. Captions cannot be turned off if they are already part of the picture.
