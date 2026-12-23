@@ -106,7 +106,8 @@ def attach(video, srt, output):
             raise ValueError("Text or timing changed in MP4. Keep the SRT separate.")
         # Linking only after verification also refuses a destination created mid-run.
         os.link(candidate, output)
-    print(f"Verified {len(original)} cues. Check the Korean track in your target player.")
+    unit = "cue" if len(original) == 1 else "cues"
+    print(f"Verified {len(original)} {unit}. Check the Korean track in your target player.")
 
 
 if __name__ == "__main__":

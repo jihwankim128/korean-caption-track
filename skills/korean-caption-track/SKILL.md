@@ -26,6 +26,6 @@ The helper copies the compressed picture and audio streams and adds a track tagg
 - If cues overlap or extend past the picture, identify the affected time range. Preserve the source and ask before retiming or changing words.
 - If the output exists, choose another unused file name. If the source already has a subtitle stream, leave it intact.
 - If verification fails, keep the original MP4 and SRT separate. Report the reason. Do not claim delivery.
-- On success, report the new path and verified cue count. If playback is available, check the subtitle switch over a visible cue with the separate SRT out of the player directory. Distinguish file verification from a playback check. Some players do not support MP4 timed text.
+- On success, report the new path and verified cue count. If playback is available, check the subtitle switch over a visible cue with the separate SRT out of the player directory. Distinguish file verification from a playback check. A player may show the track by default. Some players do not support MP4 timed text.
 
 The command keeps the export local. Uploading a video or posting it publicly is a separate decision.

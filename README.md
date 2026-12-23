@@ -19,7 +19,7 @@ Run these commands from the repository root. Set the FFMPEG environment variable
 python3 skills/korean-caption-track/scripts/add_track.py slate.mp4 examples/lens.ko.srt preview.mp4
 ```
 
-Open `preview.mp4` in a player that supports MP4 timed text. At one second, turn the Korean track on and off. Keep sidecar subtitle files in a different folder so they don't load automatically. For a separate check, read the embedded track directly.
+Open `preview.mp4` in a player that supports MP4 timed text. At one second, turn the Korean track on and off. On our FFmpeg 9.0 test, the single track was marked as the default. Your player may show it immediately. Keep sidecar subtitle files in a different folder so they don't load automatically. For a separate check, read the embedded track directly.
 
 ```sh
 "${FFMPEG:-ffmpeg}" -hide_banner -loglevel error -i preview.mp4 -map 0:s:0 -f srt -
